@@ -1,0 +1,23 @@
+{
+  "appId": "com.clockwisekids.app",
+  "appName": "ClockWise Kids",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1600,
+      "launchAutoHide": true,
+      "backgroundColor": "#EAF6FF",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#4AA8FF",
+      "overlaysWebView": false
+    }
+  }
+}
