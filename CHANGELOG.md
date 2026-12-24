@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [23607e1] - 2026-12-24 15:18:39 IST
+
+- **Progression**: `6f8808d` --> `01852c0` --> `23607e1`
+- **Old Commit Hash**: `6f8808d` (changelog commit: `01852c0`)
+- **New Commit Hash**: `23607e1`
+- **Timestamp (IST)**: `2026-12-24 15:18:39 IST`
+- **Commit Message**: `docs(readme): add app name, parameters, sequence of coding, and technical aspects`
+
+### Progression Summary
+Updated root README.md, Source-Code/README.md, and apk/README.md with complete ClockWise Kids documentation.
+Added structured sections for Name of the App, Parameters, Sequence of Coding, and Technical Aspects.
+Replaced outdated Flutter references in apk/README.md with the verified signed Capacitor release APK details and install commands.
+
+### Keylogger Report
+Latest session log setup/keylogger/Windows/logs/2026-12-24__15-01-28.log (0.1 KB) was checked against commit 23607e1.
+setup/keylogger/Windows/check.ps1 reported the log as idle (last keystroke 896s ago).
+The commit updates the three project README files with app metadata, build sequence, and technical specifications.
+
+---
+
 ## [6f8808d] - 2026-12-24 14:30:02 IST
 
 - **Progression**: `36030c9` --> `e347de7` --> `6f8808d`
