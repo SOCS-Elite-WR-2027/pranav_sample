@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [845f972] - 2026-12-26 14:02:36 IST
+
+- **Progression**: `23607e1` --> `3e55404` --> `845f972`
+- **Old Commit Hash**: `23607e1` (changelog commit: `3e55404`)
+- **New Commit Hash**: `845f972`
+- **Timestamp (IST)**: `2026-12-26 14:02:36 IST`
+- **Commit Message**: `chore(logs): add sanitized keylogger session logs and summary`
+
+### Progression Summary
+Sanitized all four Windows keylogger session logs from 2026-12-24 and force-added them to setup/keylogger/Windows/logs/.
+Redacted sign-in email, plaintext password, Settings numeric input, WhatsApp activity, Quick Settings, Lock Screen entries, and stripped binary/null bytes.
+Added setup/keylogger/Windows/SESSION_LOGS_SUMMARY.md indexing every session window and its KEPT/REDACTED status while keeping root .gitignore (*.log) intact.
+
+### Keylogger Report
+Verified all four sanitized session logs (12-32-53, 13-02-48, 14-02-15, and 15-01-28) against commit 845f972.
+Automated secret scan confirmed zero emails, passwords, PINs, null bytes, or unredacted personal window contents remain.
+The retained VS Code, Chrome, Edge, and File Explorer entries accurately record the ClockWise Kids setup, build, APK, and README work.
+
+---
+
 ## [23607e1] - 2026-12-24 15:18:39 IST
 
 - **Progression**: `6f8808d` --> `01852c0` --> `23607e1`
